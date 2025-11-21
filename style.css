@@ -4,3 +4,16 @@
     top:100px;
     left: 100px;
 }
+
+
+#pillar2{
+    position: absolute;
+    left : 500px;
+    top : 510px;
+}
+
+#pillar1{
+    position: absolute;
+    left : 500px;
+    bottom : 510px;
+}
